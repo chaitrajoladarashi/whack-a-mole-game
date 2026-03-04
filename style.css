@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.grid{
+    width:330px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-gap:15px;
+}
+
+.hole{
+    width:100px;
+    height:100px;
+    background:#654321;
+    border-radius:50%;
+    position:relative;
+    cursor:pointer;
+}
+
+.mole{
+    background:url("https://cdn-icons-png.flaticon.com/512/616/616408.png");
+    background-size:80px;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    margin-top:10px;
+}
